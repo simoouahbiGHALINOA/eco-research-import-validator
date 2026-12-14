@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-research-import-validator) | [README](https://github.com/simoouahbiGHALINOA/eco-research-import-validator#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-research-import-validator/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🔬 Research Import Validator
+
+**About 🧪:** ECO-SYS Research project focused on data import 🔎 validation, maintained in a dedicated repository.
+
+📚 **Website:** [https://simoouahbighalinoa.github.io/eco-research-import-validator/](https://simoouahbighalinoa.github.io/eco-research-import-validator/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥜
+
+🦉 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->

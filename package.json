@@ -1,5 +1,5 @@
 {
-  "name": "eco-research-import-validator",
+  "name": "@eco/research-import-validator",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
